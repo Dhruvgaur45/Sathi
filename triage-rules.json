@@ -1,0 +1,171 @@
+{
+  "version": "1.0.0",
+  "disclaimer": {
+    "hi": "यह कोई डॉक्टर की जांच या बीमारी का निदान नहीं है। यह केवल सही स्वास्थ्य केंद्र तक पहुँचने का मार्गदर्शन है।",
+    "en": "This is not a diagnosis. It is only a guide to help you reach the right health worker."
+  },
+  "levels": {
+    "RED": {
+      "labelHi": "लाल · तुरंत जाएँ",
+      "labelEn": "RED · Go now",
+      "actionHi": "अभी 108 पर कॉल करें और तुरंत नज़दीकी PHC या अस्पताल जाएँ।",
+      "actionEn": "Call 108 now and go to the nearest PHC or hospital.",
+      "workerHi": "108 एम्बुलेंस / PHC डॉक्टर / अस्पताल",
+      "workerEn": "108 Ambulance / PHC Doctor / Hospital"
+    },
+    "AMBER": {
+      "labelHi": "पीला · आज ही जाएँ",
+      "labelEn": "AMBER · Go today",
+      "actionHi": "आज ही उप-स्वास्थ्य केंद्र (Sub-Centre) या PHC जाकर जाँच कराएँ।",
+      "actionEn": "Visit the Sub-Centre or PHC today for a proper check-up.",
+      "workerHi": "ANM दीदी / उप-स्वास्थ्य केंद्र या PHC",
+      "workerEn": "ANM / Sub-Centre or PHC"
+    },
+    "GREEN": {
+      "labelHi": "हरा · इस सप्ताह मिलें",
+      "labelEn": "GREEN · This week",
+      "actionHi": "इस सप्ताह ग्राम स्वास्थ्य दिवस पर आशा दीदी या ANM से मिलें। अगर कोई नया या तेज़ लक्षण दिखे तो तुरंत केंद्र जाएँ।",
+      "actionEn": "Meet ASHA or ANM at the village health day this week. Go sooner if anything worsens.",
+      "workerHi": "आशा दीदी / ANM (ग्राम स्वास्थ्य दिवस)",
+      "workerEn": "ASHA Didi / ANM at Village Health Day"
+    }
+  },
+  "symptomIcons": [
+    {
+      "id": "fast_breathing",
+      "labelHi": "तेज़ साँस / साँस में तकलीफ़",
+      "labelEn": "Fast or hard breathing",
+      "dangerTier": "red"
+    },
+    {
+      "id": "unconscious",
+      "labelHi": "बेहोशी / झटके आना",
+      "labelEn": "Fainting or fits",
+      "dangerTier": "red"
+    },
+    {
+      "id": "bleeding",
+      "labelHi": "ज़्यादा खून बहना",
+      "labelEn": "Heavy bleeding",
+      "dangerTier": "red"
+    },
+    {
+      "id": "cannot_drink",
+      "labelHi": "कुछ पी या खा न पाना",
+      "labelEn": "Unable to drink or feed",
+      "dangerTier": "red"
+    },
+    {
+      "id": "pregnancy_warning",
+      "labelHi": "गर्भावस्था में खतरे का संकेत",
+      "labelEn": "Pregnancy warning sign",
+      "dangerTier": "red"
+    },
+    {
+      "id": "severe_injury",
+      "labelHi": "गहरी चोट या बड़ा जलना",
+      "labelEn": "Deep injury or big burn",
+      "dangerTier": "red"
+    },
+    {
+      "id": "fever",
+      "labelHi": "बुखार / शरीर गरम",
+      "labelEn": "Fever / feels hot",
+      "dangerTier": "amber"
+    },
+    {
+      "id": "mild_cough",
+      "labelHi": "हल्की खाँसी या जुकाम",
+      "labelEn": "Mild cough or cold",
+      "dangerTier": "green"
+    },
+    {
+      "id": "stomach_upset",
+      "labelHi": "पेट में तकलीफ़ / कमज़ोरी",
+      "labelEn": "Stomach upset / weakness",
+      "dangerTier": "amber"
+    }
+  ],
+  "questions": [
+    {
+      "id": "breathing_trouble",
+      "kind": "yesno",
+      "critical": true,
+      "groups": ["child_under_5", "adult", "elder", "pregnant"],
+      "questionHi": "क्या साँस लेने में तकलीफ़ हो रही है, साँस बहुत तेज़ चल रही है, या पसलियाँ अंदर धँस रही हैं?",
+      "questionEn": "Is there trouble breathing, fast breathing, or chest pulling inward?",
+      "reasonRedHi": "साँस लेने में तकलीफ़ या तेज़ साँस एक गंभीर संकेत है।",
+      "reasonRedEn": "Difficulty or fast breathing needs immediate medical care."
+    },
+    {
+      "id": "fits_unconscious",
+      "kind": "yesno",
+      "critical": true,
+      "groups": ["child_under_5", "adult", "elder", "pregnant"],
+      "questionHi": "क्या झटके (दौरे) आए हैं, बेहोशी है, या उठाने पर भी जाग नहीं रहे हैं?",
+      "questionEn": "Have there been fits, fainting, or trouble waking up?",
+      "reasonRedHi": "बेहोशी या झटके आना तुरंत जाँच का संकेत है।",
+      "reasonRedEn": "Fits or unconsciousness requires urgent emergency help."
+    },
+    {
+      "id": "heavy_bleeding",
+      "kind": "yesno",
+      "critical": true,
+      "groups": ["child_under_5", "adult", "elder", "pregnant"],
+      "questionHi": "क्या कहीं से बहुत ज़्यादा खून बह रहा है जो रुक नहीं रहा?",
+      "questionEn": "Is there heavy bleeding that is not stopping?",
+      "reasonRedHi": "लगातार या ज़्यादा खून बहने पर तुरंत अस्पताल जाना ज़रूरी है।",
+      "reasonRedEn": "Heavy bleeding requires immediate emergency care."
+    },
+    {
+      "id": "unable_to_drink",
+      "kind": "yesno",
+      "critical": true,
+      "groups": ["child_under_5", "adult", "elder", "pregnant"],
+      "questionHi": "क्या वह पानी, दूध या कुछ भी पी नहीं पा रहे हैं, या जो पीते हैं तुरंत उल्टी हो जाती है?",
+      "questionEn": "Are they unable to drink, feed, or throwing up everything?",
+      "reasonRedHi": "कुछ भी पी न पाने से शरीर में पानी की भारी कमी हो सकती है।",
+      "reasonRedEn": "Inability to drink or keep fluids down needs urgent attention."
+    },
+    {
+      "id": "pregnancy_danger",
+      "kind": "yesno",
+      "critical": true,
+      "groups": ["pregnant"],
+      "questionHi": "क्या तेज़ सिरदर्द, आँखों से धुंधला दिखना, चेहरे-हाथ में अचानक सूजन, या बच्चे की हलचल कम लग रही है?",
+      "questionEn": "Is there severe headache, blurred vision, sudden swelling of face/hands, or reduced baby movement?",
+      "reasonRedHi": "गर्भावस्था में ये संकेत माँ और बच्चे की सुरक्षा के लिए तुरंत जाँच मांगते हैं।",
+      "reasonRedEn": "Pregnancy warning signs need immediate specialist care."
+    },
+    {
+      "id": "injury_or_burn",
+      "kind": "yesno",
+      "critical": false,
+      "groups": ["child_under_5", "adult", "elder", "pregnant"],
+      "questionHi": "क्या कोई गहरी चोट, बड़ा जलना, हड्डी टूटने का शक, या किसी जानवर/साँप के काटने की बात है?",
+      "questionEn": "Is there a deep wound, burn, suspected fracture, or animal/snake bite?",
+      "reasonRedHi": "गंभीर चोट, बड़े जलने या काटने पर तुरंत केंद्र पहुँचना ज़रूरी है।",
+      "reasonRedEn": "Serious injury, burn, or bite needs immediate care."
+    },
+    {
+      "id": "has_fever",
+      "kind": "yesno",
+      "critical": false,
+      "groups": ["child_under_5", "adult", "elder", "pregnant"],
+      "questionHi": "क्या शरीर बहुत गरम लग रहा है या बुखार महसूस हो रहा है?",
+      "questionEn": "Does the person feel very hot or have a fever?",
+      "reasonAmberHi": "बुखार की जाँच आज ही स्वास्थ्य केंद्र में कराना सुरक्षित है।",
+      "reasonAmberEn": "A fever should be checked at the health centre today."
+    },
+    {
+      "id": "duration_days",
+      "kind": "duration",
+      "critical": false,
+      "groups": ["child_under_5", "adult", "elder", "pregnant"],
+      "questionHi": "यह परेशानी कितने दिनों से चल रही है?",
+      "questionEn": "How many days has this problem lasted?",
+      "reasonAmberHi": "3 या अधिक दिनों से चल रही परेशानी की जाँच आज करानी चाहिए।",
+      "reasonAmberEn": "Symptoms lasting 3 or more days should be checked today."
+    }
+  ]
+}

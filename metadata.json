@@ -1,0 +1,6 @@
+{
+  "name": "Saathi",
+  "description": "Saathi: Not a doctor. A guide to the right door. Helps rural Indian families decide when and where to seek health care safely without diagnosing or suggesting medicines.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
